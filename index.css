@@ -1,0 +1,18 @@
+/* Header com a Imagem Completa (Sem cortes) */
+    header {
+      position: relative;
+      min-height: 550px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      
+      /* Mostra a imagem completa mantendo as proporções originais */
+      background: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.85) 100%),
+                  url('logo.jpg') center center / contain;
+                  
+      border-bottom: 1px solid var(--card-border);
+      margin-bottom: 2.5rem;
+    }
